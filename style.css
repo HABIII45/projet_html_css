@@ -1,0 +1,126 @@
+#section1 h2{
+    color: #f00e0e;
+    text-align: center;
+   
+}
+#intro{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: blue;
+    width: 20px;
+}
+#section1 h3{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: black;
+  font-style: normal;
+  
+  font-weight: bold;
+ 
+       
+   font-style: italic;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-weight: 100;
+   font-size: large;
+  color: black;
+}
+
+
+
+#section1 li::marker{
+    color: #f00e0e;
+    font-size: 1.5rem;
+}
+#section2 h2{
+    color: #f00e0e;
+    text-align: center;
+}
+#section2  div{
+  
+   
+   padding: 20px;
+   
+}
+#formulaire button{
+    margin-top: 20px;
+   color: white;
+   background-color: #f00e0e;
+   
+ 
+  border: none;
+  padding: 5px 10px;  
+  font-size: 18px;      
+  font-weight: bold;
+ 
+  border-radius: 5px; 
+   
+}
+#formulaire {
+  margin: auto;
+  padding: 20px;
+  width: 350px;
+}
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+.image {
+  float: right;        /* positionne à droite */
+  width: 550px;        /* largeur de l'image */
+  height: auto;        /* conserve les proportions */
+  margin-left: 25px;   /* espace entre texte et image */
+  margin-bottom: 30px; /* espace sous l'image si nécessaire */
+}
+
+
+    
+
+footer{
+    text-align: center;
+    background-color: black;
+   color: aliceblue;
+}
+section {
+  margin: 40px 0;
+}
+.simple-header {
+  background-color: #f00e0e; 
+  color: white;               
+  text-align: center;         
+  padding: 10px 20;   
+   padding: 20px 0;            
+  font-family: Arial, sans-serif;
+  font-size: 24px;           
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+       
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;          
+  gap: 20px;              
+  margin: 0;
+  padding: 0;
+  justify-content: end;
+}
+.nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.nav ul li a:hover {
+  text-decoration: underline;
+}
+#formulaire h4{
+    justify-content: center;
+    color: red;
+}
+
+
+
+
+    
